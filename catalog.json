@@ -1,0 +1,440 @@
+{
+  "last_updated": "2026-05-04 (May 2026 lineup)",
+  "subscriptions": [
+    {
+      "id": "claude_max_20x",
+      "provider": "anthropic",
+      "display_name": "Claude Max 20×",
+      "monthly_cost_usd": 200.0,
+      "has_quota_api": true,
+      "note": "/api/oauth/usage"
+    },
+    {
+      "id": "claude_max_5x",
+      "provider": "anthropic",
+      "display_name": "Claude Max 5×",
+      "monthly_cost_usd": 100.0,
+      "has_quota_api": true,
+      "note": null
+    },
+    {
+      "id": "claude_pro",
+      "provider": "anthropic",
+      "display_name": "Claude Pro",
+      "monthly_cost_usd": 20.0,
+      "has_quota_api": true,
+      "note": null
+    },
+    {
+      "id": "chatgpt_pro_200",
+      "provider": "openai",
+      "display_name": "ChatGPT Pro ($200)",
+      "monthly_cost_usd": 200.0,
+      "has_quota_api": false,
+      "note": "Includes Codex 25× boost until 2026-05-31"
+    },
+    {
+      "id": "chatgpt_plus",
+      "provider": "openai",
+      "display_name": "ChatGPT Plus",
+      "monthly_cost_usd": 20.0,
+      "has_quota_api": false,
+      "note": null
+    },
+    {
+      "id": "cursor_team",
+      "provider": "cursor",
+      "display_name": "Cursor Team",
+      "monthly_cost_usd": 40.0,
+      "has_quota_api": true,
+      "note": "Per-seat; team-wide on-demand pool"
+    },
+    {
+      "id": "glm_coding_pro",
+      "provider": "zhipu",
+      "display_name": "GLM Coding Plan Pro",
+      "monthly_cost_usd": 30.0,
+      "has_quota_api": false,
+      "note": "Claude-Code-compatible endpoint"
+    },
+    {
+      "id": "gemini_ai_pro",
+      "provider": "google",
+      "display_name": "Google AI Pro",
+      "monthly_cost_usd": 19.99,
+      "has_quota_api": false,
+      "note": null
+    },
+    {
+      "id": "gemini_ai_ultra",
+      "provider": "google",
+      "display_name": "Google AI Ultra",
+      "monthly_cost_usd": 249.99,
+      "has_quota_api": false,
+      "note": "Includes 25k AI credits/mo + Deep Think"
+    },
+    {
+      "id": "cerebras_code_max",
+      "provider": "cerebras",
+      "display_name": "Cerebras Code Max",
+      "monthly_cost_usd": 200.0,
+      "has_quota_api": false,
+      "note": "~2000 tok/s on Qwen3-Coder-480B"
+    }
+  ],
+  "models": [
+    {
+      "id": "claude-opus-4-7",
+      "provider": "anthropic",
+      "display_name": "Claude Opus 4.7",
+      "input_per_m_usd": 5.0,
+      "output_per_m_usd": 25.0,
+      "cache_read_ratio": 0.1,
+      "swe_bench_verified": 87.6,
+      "tok_per_sec_typical": 70.0,
+      "task_types": [
+        "research",
+        "scope",
+        "build",
+        "debug",
+        "review"
+      ],
+      "subscription_id": "claude_max_20x",
+      "promo_expires": null,
+      "note": "Dropped to $5/$25 on 2026-04-16 (was $15/$75)"
+    },
+    {
+      "id": "claude-sonnet-4-6",
+      "provider": "anthropic",
+      "display_name": "Claude Sonnet 4.6",
+      "input_per_m_usd": 3.0,
+      "output_per_m_usd": 15.0,
+      "cache_read_ratio": 0.1,
+      "swe_bench_verified": 84.5,
+      "tok_per_sec_typical": 80.0,
+      "task_types": [
+        "research",
+        "scope",
+        "build",
+        "debug",
+        "review"
+      ],
+      "subscription_id": "claude_max_20x",
+      "promo_expires": null,
+      "note": "General workhorse — every task type"
+    },
+    {
+      "id": "claude-haiku-4-5",
+      "provider": "anthropic",
+      "display_name": "Claude Haiku 4.5",
+      "input_per_m_usd": 1.0,
+      "output_per_m_usd": 5.0,
+      "cache_read_ratio": 0.1,
+      "swe_bench_verified": 70.0,
+      "tok_per_sec_typical": 120.0,
+      "task_types": [
+        "build",
+        "debug"
+      ],
+      "subscription_id": "claude_max_20x",
+      "promo_expires": null,
+      "note": null
+    },
+    {
+      "id": "gpt-5-5-pro",
+      "provider": "openai",
+      "display_name": "GPT-5.5 Pro",
+      "input_per_m_usd": 30.0,
+      "output_per_m_usd": 180.0,
+      "cache_read_ratio": 0.5,
+      "swe_bench_verified": 90.0,
+      "tok_per_sec_typical": 50.0,
+      "task_types": [
+        "research",
+        "scope",
+        "build",
+        "debug",
+        "review"
+      ],
+      "subscription_id": "chatgpt_pro_200",
+      "promo_expires": null,
+      "note": "Top-tier reasoning; expensive on API"
+    },
+    {
+      "id": "gpt-5-codex",
+      "provider": "openai",
+      "display_name": "GPT-5 Codex",
+      "input_per_m_usd": 1.25,
+      "output_per_m_usd": 10.0,
+      "cache_read_ratio": 0.5,
+      "swe_bench_verified": 87.0,
+      "tok_per_sec_typical": 90.0,
+      "task_types": [
+        "build",
+        "debug",
+        "review"
+      ],
+      "subscription_id": "chatgpt_pro_200",
+      "promo_expires": "2026-05-31",
+      "note": "Coding-tuned; 25× boost on Pro $200 until 2026-05-31"
+    },
+    {
+      "id": "gpt-5",
+      "provider": "openai",
+      "display_name": "GPT-5",
+      "input_per_m_usd": 1.25,
+      "output_per_m_usd": 10.0,
+      "cache_read_ratio": 0.5,
+      "swe_bench_verified": 88.7,
+      "tok_per_sec_typical": 80.0,
+      "task_types": [
+        "research",
+        "scope",
+        "build",
+        "debug",
+        "review"
+      ],
+      "subscription_id": "chatgpt_pro_200",
+      "promo_expires": null,
+      "note": null
+    },
+    {
+      "id": "gpt-5-4",
+      "provider": "openai",
+      "display_name": "GPT-5.4",
+      "input_per_m_usd": 2.5,
+      "output_per_m_usd": 15.0,
+      "cache_read_ratio": 0.5,
+      "swe_bench_verified": 85.0,
+      "tok_per_sec_typical": 75.0,
+      "task_types": [
+        "research",
+        "scope",
+        "build",
+        "debug",
+        "review"
+      ],
+      "subscription_id": "chatgpt_plus",
+      "promo_expires": null,
+      "note": null
+    },
+    {
+      "id": "gpt-5-mini",
+      "provider": "openai",
+      "display_name": "GPT-5 mini",
+      "input_per_m_usd": 0.25,
+      "output_per_m_usd": 2.0,
+      "cache_read_ratio": 0.5,
+      "swe_bench_verified": 75.0,
+      "tok_per_sec_typical": 120.0,
+      "task_types": [
+        "build",
+        "debug"
+      ],
+      "subscription_id": "chatgpt_plus",
+      "promo_expires": null,
+      "note": null
+    },
+    {
+      "id": "o3-pro",
+      "provider": "openai",
+      "display_name": "o3-pro",
+      "input_per_m_usd": 20.0,
+      "output_per_m_usd": 80.0,
+      "cache_read_ratio": 0.5,
+      "swe_bench_verified": 85.0,
+      "tok_per_sec_typical": 30.0,
+      "task_types": [
+        "scope",
+        "build",
+        "debug"
+      ],
+      "subscription_id": "chatgpt_pro_200",
+      "promo_expires": null,
+      "note": "Reasoning specialist; slow but deep"
+    },
+    {
+      "id": "gemini-3-pro",
+      "provider": "google",
+      "display_name": "Gemini 3 Pro",
+      "input_per_m_usd": 2.0,
+      "output_per_m_usd": 12.0,
+      "cache_read_ratio": 0.25,
+      "swe_bench_verified": 83.0,
+      "tok_per_sec_typical": 90.0,
+      "task_types": [
+        "research",
+        "scope",
+        "build",
+        "debug",
+        "review"
+      ],
+      "subscription_id": "gemini_ai_pro",
+      "promo_expires": null,
+      "note": "$2/$12 ≤200k ctx; $4/$18 above"
+    },
+    {
+      "id": "gemini-3-1-pro-thinking",
+      "provider": "google",
+      "display_name": "Gemini 3.1 Pro Thinking",
+      "input_per_m_usd": 4.0,
+      "output_per_m_usd": 18.0,
+      "cache_read_ratio": 0.25,
+      "swe_bench_verified": 86.0,
+      "tok_per_sec_typical": 60.0,
+      "task_types": [
+        "research",
+        "scope",
+        "build",
+        "debug",
+        "review"
+      ],
+      "subscription_id": "gemini_ai_ultra",
+      "promo_expires": null,
+      "note": "Deep Think; AI Ultra exclusive"
+    },
+    {
+      "id": "gemini-2-5-flash",
+      "provider": "google",
+      "display_name": "Gemini 2.5 Flash",
+      "input_per_m_usd": 0.3,
+      "output_per_m_usd": 2.5,
+      "cache_read_ratio": 0.25,
+      "swe_bench_verified": 70.0,
+      "tok_per_sec_typical": 200.0,
+      "task_types": [
+        "build",
+        "debug"
+      ],
+      "subscription_id": null,
+      "promo_expires": null,
+      "note": "Has free tier on AI Studio"
+    },
+    {
+      "id": "deepseek-v4-flash",
+      "provider": "deepseek",
+      "display_name": "DeepSeek V4 Flash",
+      "input_per_m_usd": 0.14,
+      "output_per_m_usd": 0.28,
+      "cache_read_ratio": 0.1,
+      "swe_bench_verified": 74.0,
+      "tok_per_sec_typical": 80.0,
+      "task_types": [
+        "build",
+        "debug",
+        "research"
+      ],
+      "subscription_id": null,
+      "promo_expires": null,
+      "note": "Cheapest competent option"
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "provider": "deepseek",
+      "display_name": "DeepSeek V4 Pro",
+      "input_per_m_usd": 0.435,
+      "output_per_m_usd": 0.87,
+      "cache_read_ratio": 0.008,
+      "swe_bench_verified": 80.6,
+      "tok_per_sec_typical": 60.0,
+      "task_types": [
+        "build",
+        "debug",
+        "review"
+      ],
+      "subscription_id": null,
+      "promo_expires": "2026-05-31",
+      "note": "75% promo until 2026-05-31; doubles after"
+    },
+    {
+      "id": "kimi-k2-6",
+      "provider": "moonshot",
+      "display_name": "Kimi K2.6",
+      "input_per_m_usd": 0.6,
+      "output_per_m_usd": 2.5,
+      "cache_read_ratio": 0.25,
+      "swe_bench_verified": 73.0,
+      "tok_per_sec_typical": 65.0,
+      "task_types": [
+        "build",
+        "debug",
+        "research"
+      ],
+      "subscription_id": null,
+      "promo_expires": null,
+      "note": "Anthropic-compatible endpoint"
+    },
+    {
+      "id": "qwen3-coder-next",
+      "provider": "alibaba",
+      "display_name": "Qwen3-Coder-Next",
+      "input_per_m_usd": 0.12,
+      "output_per_m_usd": 0.8,
+      "cache_read_ratio": 0.5,
+      "swe_bench_verified": 70.6,
+      "tok_per_sec_typical": 70.0,
+      "task_types": [
+        "build",
+        "debug",
+        "research"
+      ],
+      "subscription_id": null,
+      "promo_expires": null,
+      "note": "Use US-Virginia DashScope endpoint"
+    },
+    {
+      "id": "glm-5",
+      "provider": "zhipu",
+      "display_name": "GLM-5",
+      "input_per_m_usd": 1.0,
+      "output_per_m_usd": 3.2,
+      "cache_read_ratio": 0.2,
+      "swe_bench_verified": 80.0,
+      "tok_per_sec_typical": 70.0,
+      "task_types": [
+        "research",
+        "scope",
+        "build",
+        "debug",
+        "review"
+      ],
+      "subscription_id": "glm_coding_pro",
+      "promo_expires": null,
+      "note": "Anthropic-compatible endpoint; works with Claude Code"
+    },
+    {
+      "id": "qwen3-coder-480b-cerebras",
+      "provider": "cerebras",
+      "display_name": "Qwen3-Coder-480B (Cerebras)",
+      "input_per_m_usd": 0.6,
+      "output_per_m_usd": 3.9,
+      "cache_read_ratio": 1.0,
+      "swe_bench_verified": 78.0,
+      "tok_per_sec_typical": 2000.0,
+      "task_types": [
+        "build",
+        "debug"
+      ],
+      "subscription_id": "cerebras_code_max",
+      "promo_expires": null,
+      "note": "Speed champion: ~2000 tok/sec"
+    },
+    {
+      "id": "qwen3-coder-next-mlx",
+      "provider": "local",
+      "display_name": "Qwen3-Coder-Next (MLX local)",
+      "input_per_m_usd": 0.0,
+      "output_per_m_usd": 0.0,
+      "cache_read_ratio": 0.0,
+      "swe_bench_verified": 70.0,
+      "tok_per_sec_typical": 30.0,
+      "task_types": [
+        "build",
+        "debug"
+      ],
+      "subscription_id": null,
+      "promo_expires": null,
+      "note": "Free; runs on M-series via LM Studio"
+    }
+  ]
+}
